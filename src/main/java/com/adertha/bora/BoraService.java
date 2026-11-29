@@ -8,6 +8,7 @@ import org.springframework.transaction.annotation.Transactional;
 
 import com.adertha.bora.dto.BoraResponse;
 import com.adertha.bora.dto.CreateBoraRequest;
+import com.adertha.bora.exception.BoraNameTakenException;
 import com.adertha.user.CurrentUser;
 
 @Service

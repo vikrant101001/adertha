@@ -1,4 +1,4 @@
-package com.adertha.bora;
+package com.adertha.bora.exception;
 
 import org.springframework.http.HttpStatus;
 import org.springframework.http.ProblemDetail;
